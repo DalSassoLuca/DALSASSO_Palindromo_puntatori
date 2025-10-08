@@ -10,13 +10,13 @@ int main(void) {
     }
     *fine--;
     while (*inizio < *fine) {
-        if (*inizio == ' ') {
+         while(*inizio == ' ') {
             *inizio++;
         }
-        if (*fine == ' ') {
+         while(*fine == ' ') {
             *fine--;
         }
-        if (*inizio != *fine) {
+         if(*inizio != *fine) {
             palindroma = 0;
             break;
         }
